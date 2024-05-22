@@ -112,7 +112,7 @@ Coloque os eixos já soldados no case montado, nivelando com as porcas e ruelas.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Estrutura%20montada%20com%20os%20eixos%20XY.jpeg" alt="Estrutura montada com os eixos XY" width="500">
 
-### Passo 9: Montar o Eixo Z
+### Passo 9: Montar o Eixo Z e a base do eixo Y
 
 A montagem do eixo Z pode variar dependendo das preferências pessoais e das necessidades específicas do projeto. Abaixo, são fornecidas algumas abordagens de outros tutoriais de CNC comuns para a montagem do eixo Z:
 
