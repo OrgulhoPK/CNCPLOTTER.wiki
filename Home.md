@@ -53,7 +53,7 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 12. **Placa de Espuma ou Metálica 10x5cm**
     - **Quantidade:** 1 unidade
 
-Todos os softwares e códigos estão disponíveis no repositório deste GitHub.
+Todos os softwares e códigos estão disponíveis no repositório deste [GitHub](https://github.com/OrgulhoPK/CNCPLOTTER).
 
 ---
 
