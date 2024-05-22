@@ -7,7 +7,6 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 ---
 ## Lista de Materiais Necessários
 
-### Componentes Eletrônicos
 1. **Arduino UNO**
    - **Descrição:** Controlador principal para receber e processar os comandos do arquivo G-code.
    - **Quantidade:** 1 unidade
@@ -20,7 +19,6 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
    - **Descrição:** [Descrição do servo motor]
    - **Quantidade:** 1 unidade
 
-### Componentes de Movimento
 4. **Gravador CD/DVD**
    - **Descrição:** [Descrição do gravador CD/DVD]
    - **Quantidade:** 2 unidades
@@ -29,12 +27,10 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
    - **Tipo:** Serve no parafuso M4x35mm
    - **Quantidade:** 20 unidades
 
-### Materiais de Conexão
 6. **Fio de Cobre**
    - **Tipo:** Flexível, 0.75mm
    - **Quantidade:** 2 metros
 
-### Fixadores
 7. **Parafusos**
    - **Tipo:** M4x35mm
    - **Quantidade:** 10 unidades
@@ -47,7 +43,6 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
    - **Tipo:** M4x35mm
    - **Quantidade:** 40 unidades
 
-### Outros
 10. **Caneta**
     - **Tipo:** Comum, esferográfica
     - **Quantidade:** 1 unidade
@@ -58,7 +53,6 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 12. **Placa de Espuma ou Metálica 10x5cm**
     - **Quantidade:** 1 unidade
 
-### Nota
 Todos os softwares e códigos estão disponíveis no repositório deste GitHub.
 
 ---
