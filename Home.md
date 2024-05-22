@@ -67,10 +67,6 @@ Todos os softwares e códigos estão disponíveis no repositório deste GitHub.
 
 Para a realização da montagem, vale lembrar que TODOS os materiais citados acima serão utilizados para a montagem física da CNC, com exceção dos materiais usados no eixo Z (Placa 10x5cm, caneta), que dependendo da ocasião, poderão ser substituídos de acordo com a disponibilidade dos mesmos.
 
-## Montagem da CNC
-
-Para a realização da montagem, vale lembrar que TODOS os materiais citados acima serão utilizados para a montagem física da CNC, com exceção dos materiais usados no eixo Z (Placa 10x5cm, caneta), que dependendo da ocasião, poderão ser substituídos de acordo com a disponibilidade dos mesmos.
-
 ### Passo 1: Separar os Componentes dos Drivers de CD/DVD
 A montagem começa abrindo e separando os componentes dos drivers de CD/DVD.
 
@@ -118,22 +114,22 @@ Coloque os eixos já soldados no case montado, nivelando com as porcas e ruelas.
 
 ### Passo 9: Montar o Eixo Z
 
-A montagem do eixo Z pode variar dependendo das preferências pessoais e das necessidades específicas do projeto. Abaixo, são fornecidas algumas abordagens comuns para a montagem do eixo Z:
+A montagem do eixo Z pode variar dependendo das preferências pessoais e das necessidades específicas do projeto. Abaixo, são fornecidas algumas abordagens de outros tutoriais de CNC comuns para a montagem do eixo Z:
 
-1. **Montagem com Fusos de Rosca:** Este método envolve a utilização de fusos de rosca para movimentar a plataforma verticalmente. É uma opção popular devido à sua precisão e estabilidade.
+1. **Montagem padrão com base, caneta e servo motor** 
 
-   - *Imagem:* [Exemplo de montagem com fusos de rosca](link_da_imagem)
-   - *Vídeo Tutorial:* [Montagem do eixo Z com fusos de rosca](link_do_vídeo)
+   - *Imagem:* [Exemplo 1 de montagem do eixo Z](https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Modelo%201-EixoZ.jpeg)
+   - *Vídeo Tutorial Completo:* [How to make a DIY mini Arduino CNC drawing machine using two CD / DVD ROMs](https://www.youtube.com/watch?v=KsZn5lQo1DY&ab_channel=SriTuHobby)
 
-2. **Montagem com Hastes Roscadas:** Nesta abordagem, hastes roscadas são usadas para permitir o movimento vertical da plataforma. É uma opção mais simples em comparação com os fusos de rosca, mas pode oferecer menos precisão em alguns casos.
+2. **Montagem com partes do driver**
 
-   - *Imagem:* [Exemplo de montagem com hastes roscadas](link_da_imagem)
-   - *Vídeo Tutorial:* [Montagem do eixo Z com hastes roscadas](link_do_vídeo)
+   - *Imagem:* [Exemplo 2 de montagem do eixo Z](https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Modelo%202-EixoZ.jpeg)
+   - *Vídeo Tutorial:* [How to make Mini CNC plotter machine at home using Arduino, L293d Motor shield & old DVD drive](https://www.youtube.com/watch?v=opZ9RgmOIpc&ab_channel=MrInnovative)
 
-3. **Montagem com Polias e Correias:** Alguns projetos utilizam polias e correias para criar o movimento vertical da plataforma. Esta abordagem pode oferecer uma operação suave e silenciosa.
+3. **Montagem com base acrílica **
 
-   - *Imagem:* [Exemplo de montagem com polias e correias](link_da_imagem)
-   - *Vídeo Tutorial:* [Montagem do eixo Z com polias e correias](link_do_vídeo)
+   - *Imagem:* [Exemplo de montagem com polias e correias](https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Modelo%203-EixoZ.jpeg)
+   - *Vídeo Tutorial:* [Mini cnc arduino partes mecanicas](https://www.youtube.com/watch?v=B-9iX34_5gs&list=PLRCUGdiwjMbpPWgmiWWTU_iUyUwSsUdWU&index=2&ab_channel=proyectoF)
 
 É importante escolher o método de montagem que melhor atenda às suas necessidades de projeto e recursos disponíveis. Para obter mais detalhes sobre cada método, consulte as imagens fornecidas e os vídeos tutoriais vinculados.
 
