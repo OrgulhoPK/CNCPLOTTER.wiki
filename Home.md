@@ -139,7 +139,7 @@ A montagem do eixo Z pode variar dependendo das preferências pessoais e das nec
    - *Imagem:* [Exemplo 2 de montagem do eixo Z](https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Modelo%202-EixoZ.jpeg)
    - *Vídeo Tutorial:* [How to make Mini CNC plotter machine at home using Arduino, L293d Motor shield & old DVD drive](https://www.youtube.com/watch?v=opZ9RgmOIpc&ab_channel=MrInnovative)
 
-3. **Montagem com base acrílica **
+3. **Montagem com base acrílica**
 
    - *Imagem:* [Exemplo de montagem com polias e correias](https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Modelo%203-EixoZ.jpeg)
    - *Vídeo Tutorial:* [Mini cnc arduino partes mecanicas](https://www.youtube.com/watch?v=B-9iX34_5gs&list=PLRCUGdiwjMbpPWgmiWWTU_iUyUwSsUdWU&index=2&ab_channel=proyectoF)
