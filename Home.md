@@ -119,7 +119,7 @@ A montagem do eixo Z pode variar dependendo das preferências pessoais e das nec
 1. **Montagem padrão com base, caneta e servo motor** 
 
    - *Imagem:* [Exemplo 1 de montagem do eixo Z](https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Modelo%201-EixoZ.jpeg)
-   - *Vídeo Tutorial Completo:* [How to make a DIY mini Arduino CNC drawing machine using two CD / DVD ROMs](https://www.youtube.com/watch?v=KsZn5lQo1DY&ab_channel=SriTuHobby)
+   - *Vídeo Tutorial:* [How to make a DIY mini Arduino CNC drawing machine using two CD / DVD ROMs](https://www.youtube.com/watch?v=KsZn5lQo1DY&ab_channel=SriTuHobby)
 
 2. **Montagem com partes do driver**
 
