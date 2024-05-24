@@ -8,57 +8,25 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 ## Lista de Materiais Necessários
 
 
-| Nº | Nome | Descrição | Quantidade |
-| --- | --- | --- | --- |
-| --- | --- | --- | --- |
-| --- | --- | --- | --- |
-1. **Arduino UNO**
-   - **Descrição:** Controlador principal para receber e processar os comandos do arquivo G-code.
-   - **Quantidade:** 1 unidade
+| Nº | Nome | Quantidade |
+| --- | --- | --- |
+| 1 | Arduino UNO | 01 Un. |
+| 2 | Driver de motor L293D (Motor Shield) | 01 Un. |
+| 3 | Servo motor | 01 Un. |
+| 4 | Gravador CD/DVD | 02 Un. |
+| 5 | Fio de Cobre Flexível, 0.75mm (metro) | 02 Un. |
+| 6 | Parafusos M4x35mm | 10 Un. |
+| 7 | Porcas para parafuso M4x35mm | 40 Un. |
+| 8 | Molas que sirvam nos parafusos M4x35mm | 20 Un. |
+| 9 | Arruelas para parafuso M4x35mm | 40 Un. |
+| 10 | Caneta esferográfica | 01 Un. |
+| 11 | Placa Metálica 5x5cm | 01 Un. |
+| 12 | Placa de Espuma ou Metálica 10x5cm | 01 Un. |
 
-2. **Placa driver de motor L293D (Motor Shield)**
-   - **Descrição:** Permite o controle dos motores de passo, para mover os eixos X e Y.
-   - **Quantidade:** 1 unidade
 
-3. **Servo motor**
-   - **Descrição:** [Descrição do servo motor]
-   - **Quantidade:** 1 unidade
+> [!NOTE]
+> Todos os softwares e códigos estão disponíveis no repositório deste [GitHub](https://github.com/OrgulhoPK/CNCPLOTTER).
 
-4. **Gravador CD/DVD**
-   - **Descrição:** [Descrição do gravador CD/DVD]
-   - **Quantidade:** 2 unidades
-
-5. **Mola**
-   - **Tipo:** Serve no parafuso M4x35mm
-   - **Quantidade:** 20 unidades
-
-6. **Fio de Cobre**
-   - **Tipo:** Flexível, 0.75mm
-   - **Quantidade:** 2 metros
-
-7. **Parafusos**
-   - **Tipo:** M4x35mm
-   - **Quantidade:** 10 unidades
-
-8. **Porcas para parafuso**
-   - **Tipo:** M4x35mm
-   - **Quantidade:** 40 unidades
-
-9. **Arruelas para parafuso**
-   - **Tipo:** M4x35mm
-   - **Quantidade:** 40 unidades
-
-10. **Caneta**
-    - **Tipo:** Comum, esferográfica
-    - **Quantidade:** 1 unidade
-
-11. **Placa Metálica 5x5cm**
-    - **Quantidade:** 1 unidade
-
-12. **Placa de Espuma ou Metálica 10x5cm**
-    - **Quantidade:** 1 unidade
-
-Todos os softwares e códigos estão disponíveis no repositório deste [GitHub](https://github.com/OrgulhoPK/CNCPLOTTER).
 
 ---
 
