@@ -7,7 +7,6 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 ---
 ## Lista de Materiais Necessários
 
-
 | Nº | Nome | Quantidade |
 | --- | --- | --- |
 | 1 | Arduino UNO | 01 Un. |
@@ -34,73 +33,93 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 
 Para a realização da montagem, vale lembrar que TODOS os materiais citados acima serão utilizados para a montagem física da CNC, com exceção dos materiais usados no eixo Z (Placa 10x5cm, caneta), que dependendo da ocasião, poderão ser substituídos de acordo com a disponibilidade dos mesmos.
  
- 
- **Passo 1 - Separar os componentes dos drivers de CD/DVD:**
+ <details>
 
+<summary> Passo 1 - Separar os componentes dos drivers de CD/DVD. </summary>
 
-A montagem começa abrindo e separando os componentes dos drivers de CD/DVD.
+- A montagem começa abrindo e separando os componentes dos drivers de CD/DVD.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Driver%20CD-DVD%20desmontado.jpeg" alt="Driver CD/DVD desmontado" width="500">
  
- 
- **Passo 2 - Montar a Estrutura:**
+</details>
 
-A estrutura pode ser montada do jeito que preferir. Neste caso, foi mais viável reutilizar a carcaça dos drivers.
+<details>
+
+<summary>Passo 2 - Montar a Estrutura.</summary>
+
+- A estrutura pode ser montada do jeito que preferir. Neste caso, foi mais viável reutilizar a carcaça dos drivers.
 
 - Obtenha as medidas da parte de trás para furar e use essas medidas para furar a outra carcaça na horizontal.
-- **Nota:** Analise se a parte de trás de alguma das duas carcaças é fechada. Caso nenhuma tenha uma parte metálica fechada, faça os furos na parte lateral.
+> Nota: 
+> Analise se a parte de trás de alguma das duas carcaças é fechada. Caso nenhuma tenha uma parte metálica fechada, faça os furos na parte lateral.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Medidas%20para%20furos%20da%20parte%20horizontal_.jpg" alt="Medidas para furos da parte horizontal" width="500">
  
- 
- **Passo 3 - Fazer os Furos nas Carcaças:**
+</details>
 
-Para furar a segunda carcaça, utilize como base o furo da primeira, marcando onde estão os furos.
+<details> 
+<summary> Passo 3 - Fazer os Furos nas Carcaças. </summary> 
+
+- Para furar a segunda carcaça, utilize como base o furo da primeira, marcando onde estão os furos.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Montagem%20inicial%20do%20case.jpg" alt="Montagem inicial do case" width="500">
- 
- 
- **Passo 4 - Juntar as Carcaças:**
 
-Junte as duas carcaças e utilize dois parafusos, duas porcas e quatro ruelas para fixação do case.
+</details> 
+ 
+<details> 
+
+<summary> Passo 4 - Juntar as Carcaças. </summary> 
+
+- Junte as duas carcaças e utilize dois parafusos, duas porcas e quatro ruelas para fixação do case.
 
   <tr>
     <td><img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Montagem%20do%20case%20inicial%20com%20tampa%20frontal.jpg" alt="Montagem inicial do case com tampa frontal" width="27.95%"></td>
     <td><img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Montagem%20inicial%20do%20case%20sem%20tampa%20frontal.jpg" alt="Montagem inicial do case sem tampa frontal" width="30%"></td>
   </tr>
- 
- 
- **Passo 5 - Preparar os Eixos X e Y:**
 
-Para a montagem dos eixos X e Y, prepare a peça com o motor de passo, removendo cabos conectados e motores adicionais.
+</details> 
+ 
+ <details> 
+
+<summary> Passo 5 - Preparar os Eixos X e Y. </summary> 
+
+- Para a montagem dos eixos X e Y, prepare a peça com o motor de passo, removendo cabos conectados e motores adicionais.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Eixo%20X-Y.jpeg" alt="Eixo X-Y removido do driver CD/DVD" width="500">
- 
- 
- **Passo 6 - Testar os Motores de Passo:**
 
-Depois da remoção, teste o motor de passo do eixo para entender suas conexões. Eles possuem 4 pinos (2 bobinas). Para isso, use um multímetro ou um LED simples.
+</details>   
+<details> 
+
+<summary> Passo 6 - Testar os Motores de Passo. </summary> 
+
+- Depois da remoção, teste o motor de passo do eixo para entender suas conexões. Eles possuem 4 pinos (2 bobinas). Para isso, use um multímetro ou um LED simples.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Teste%20motor%20de%20passo%204%20pinos%20no%20mult%C3%ADmetro.jpg" alt="Teste de continuidade no multímetro" width="500">
- 
- 
- **Passo 7 - Soldar os Fios nos Motores de Passo:**
 
-Assim que testado e identificadas as bobinas, solde os fios nas bobinas, de maneira que fique fácil notar quais fios são de cada bobina.
+</details> 
+<details> 
+
+<summary> Passo 7 - Soldar os Fios nos Motores de Passo. </summary> 
+
+- Assim que testado e identificadas as bobinas, solde os fios nas bobinas, de maneira que fique fácil notar quais fios são de cada bobina.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Solda%20dos%204%20pinos%20do%20motor%20de%20passo.jpg" alt="Solda dos 4 pinos do motor de passo" width="500">
- 
- 
- **Passo 8 - Instalar os Eixos no Case:**
 
-Coloque os eixos já soldados no case montado, nivelando com as porcas e ruelas.
+</details> 
+<details> 
+
+<summary> Passo 8 - Instalar os Eixos no Case. </summary> 
+
+- Coloque os eixos já soldados no case montado, nivelando com as porcas e ruelas.
 
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/blob/main/Images_wiki/Estrutura%20montada%20com%20os%20eixos%20XY.jpeg" alt="Estrutura montada com os eixos XY" width="500">
- 
- 
- **Passo 9 - Montar o Eixo Z e a base do eixo Y:**
 
-A montagem do eixo Z pode variar dependendo das preferências pessoais e das necessidades específicas do projeto. Abaixo, são fornecidas algumas abordagens de outros tutoriais de CNC comuns para a montagem do eixo Z:
+</details> 
+<details> 
+
+<summary> Passo 9 - Montar o Eixo Z e a base do eixo Y. </summary> 
+
+- A montagem do eixo Z pode variar dependendo das preferências pessoais e das necessidades específicas do projeto. Abaixo, são fornecidas algumas abordagens de outros tutoriais de CNC comuns para a montagem do eixo Z:
 
 1. **Montagem padrão com base, caneta e servo motor** 
 
@@ -118,4 +137,18 @@ A montagem do eixo Z pode variar dependendo das preferências pessoais e das nec
    - *Vídeo Tutorial:* [Mini cnc arduino partes mecanicas](https://www.youtube.com/watch?v=B-9iX34_5gs&list=PLRCUGdiwjMbpPWgmiWWTU_iUyUwSsUdWU&index=2&ab_channel=proyectoF)
 
 É importante escolher o método de montagem que melhor atenda às suas necessidades de projeto e recursos disponíveis. Para obter mais detalhes sobre cada método, consulte as imagens fornecidas e os vídeos tutoriais vinculados.
+
+</details> 
+
+
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
 
