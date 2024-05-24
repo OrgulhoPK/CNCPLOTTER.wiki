@@ -168,7 +168,7 @@ Passos:
 - Adicione as duas bibliotecas [Servo.h](https://github.com/arduino-libraries/Servo/archive/refs/heads/master.zip) e [AFMotor.h](https://github.com/adafruit/Adafruit-Motor-Shield-library/archive/refs/heads/master.zip), no programa do Arduino.
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/assets/108903467/7b59296a-23a3-464a-b64f-489d075ba94a" alt="Adicionando bibliotecas no arduino" width="1000">
 
-- O arquivo na pasta [CNC_code](https://github.com/OrgulhoPK/CNCPLOTTER/tree/main/CNC_code), está o código de pré configuração do arduino, com o motor-shield L293D. Abra o software do arduino, e faça upload para a placa.
+- Na pasta [CNC_code](https://github.com/OrgulhoPK/CNCPLOTTER/tree/main/CNC_code), está o código de pré configuração do Arduino, com o motor-shield L293D. Abra-o e faça upload para a placa.
 <img src="https://github.com/OrgulhoPK/CNCPLOTTER/assets/108903467/6dbec1c8-1a4c-4c82-be4c-a5544cb9dd11" alt="Realizando o upload na placa Arduino" width="1000">
 
 
