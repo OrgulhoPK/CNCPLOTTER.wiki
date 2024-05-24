@@ -7,6 +7,11 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 ---
 ## Lista de Materiais Necessários
 
+
+| Nº | Nome | Descrição | Quantidade |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
 1. **Arduino UNO**
    - **Descrição:** Controlador principal para receber e processar os comandos do arquivo G-code.
    - **Quantidade:** 1 unidade
