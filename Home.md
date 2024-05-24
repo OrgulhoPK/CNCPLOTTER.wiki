@@ -29,6 +29,7 @@ Além disso, o programa Arduino configura a máquina CNC para funcionar, e um pr
 
 ---
 
+
 ## Montagem da CNC
 
 Para a realização da montagem, vale lembrar que TODOS os materiais citados acima serão utilizados para a montagem física da CNC, com exceção dos materiais usados no eixo Z (Placa 10x5cm, caneta), que dependendo da ocasião, poderão ser substituídos de acordo com a disponibilidade dos mesmos.
@@ -140,15 +141,51 @@ Para a realização da montagem, vale lembrar que TODOS os materiais citados aci
 
 </details> 
 
+---
+
+## Instalação e configuração dos Drivers.
+
+Programas necessários:
+
+ - [Arduino IDE](https://www.arduino.cc/en/software) (Utilizado para programar o Arduino com o Motorshield)
+ - [Inkscape 0.48](https://inkscape.org/release/inkscape-0.48/?latest=1) (Necessário para gerar o arquivo GCode, apartir de um PNG)
+ - [Processing 3.5.4](https://processing.org/download/) (Necessário para enviar os comandos do GCode para o arduino configurado)
 
 
- 
- 
+> [!NOTE]
+> Nesta parte do tutorial, os passos estão acompanhados de um GIF, ilustrando como prosseguir.
 
- 
- 
+Passos:
 
- 
- 
+<details> 
+
+<summary> Configurar o Arduino com o Motor-Shield. </summary> 
 
 
+
+
+
+- Adicione as duas bibliotecas [Servo.h](https://github.com/arduino-libraries/Servo/archive/refs/heads/master.zip) e [AFMotor.h](https://github.com/adafruit/Adafruit-Motor-Shield-library/archive/refs/heads/master.zip), no programa do Arduino.
+<img src="https://github.com/OrgulhoPK/CNCPLOTTER/assets/108903467/7b59296a-23a3-464a-b64f-489d075ba94a" alt="Adicionando bibliotecas no arduino" width="1000">
+
+- O arquivo na pasta [CNC_code](https://github.com/OrgulhoPK/CNCPLOTTER/tree/main/CNC_code), está o código de pré configuração do arduino, com o motor-shield L293D. Abra o software do arduino, e faça upload para a placa.
+<img src="https://github.com/OrgulhoPK/CNCPLOTTER/assets/108903467/6dbec1c8-1a4c-4c82-be4c-a5544cb9dd11" alt="Realizando o upload na placa Arduino" width="1000">
+
+
+
+
+
+
+
+
+
+</details> 
+
+
+2- Agora vamos configurar o software Inkscape. Para isso, baixe e instale este software através do link abaixo. Inkscape: https://inkscape.org/release/inkscape-0.48/?latest=1
+
+3- Em seguida, inclua a extensão do código G no software. Para isso, use os arquivos da pasta "G-code extention" insira-o na pasta de extensão de instalação do software Inkscape. (slide 22)
+
+4- Para vetorizar a imagem, e gerar o arquivo .gcode, siga o passo a passo dos slides 23 a 32.
+
+5- Ok, vamos executar o arquivo de código G-code. Para isso, baixe e instale o Processing IDE. Processing IDE: https://processing.org/download/
